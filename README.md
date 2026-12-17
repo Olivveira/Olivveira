@@ -112,10 +112,6 @@ public class YanOliveira : SoftwareEngineer
   <img height="170" src="https://streak-stats.demolab.com?user=Olivveira&theme=tokyonight&hide_border=true&locale=pt_BR&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" />
 </p>
 
-<p align="center">
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Olivveira&bg_color=1a1b27&color=a78bfa&line=7c3aed&point=ffffff&area=true&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20dos%20%C3%BAltimos%2031%20dias" />
-</p>
-
 <!-- Cobrinha comendo as contribuições (gerada pela Action em .github/workflows/snake.yml) -->
 <p align="center">
   <picture>
